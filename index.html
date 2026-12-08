@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+      .dark {
+        background: linear-gradient(to right, #434343 0%, black 100%);
+        color: rgb(229, 227, 227);
+      }
+
+      .dark .container {
+        background-color: rgb(81, 79, 79);
+      }
+
+      .dark .list-container {
+        background: linear-gradient(to right, #434343 0%, black 100%);
+        color: rgb(229, 227, 227);
+      }
+
+      .dark .learn-more {
+        border: 1px solid black;
+        background: black;
+        color: white;
+      }
+
+      .dark .learn-more:hover {
+        color: black;
+      }
+
+      .dark footer {
+        background: linear-gradient(to right, #434343 0%, black 100%);
+        color: rgb(229, 227, 227);
+      }
+
+      .dark footer a {
+        color: rgb(197, 133, 133);
+      }
+
+      .dark footer a:hover {
+        color: rgb(146, 31, 31);
+      }
+
+      body {
+       background: radial-gradient(
+          circle at 0% 0.5%,
+          rgb(241, 241, 242) 0.1%,
+          rgb(224, 226, 228) 100.2%
+        ); 
+        margin: 20px auto;
+      }
+
+      .dark-mode-button {
+        font-size: 14px;
+        border: 1px solid black;
+        background: black;
+        color: white;
+        border-radius: 5px;
+        margin: 10px;
+        padding: 8px 12px;
+        transition: all 200ms ease-in-out;
+      }
+
+      .dark-mode-button:hover {
+        background: transparent;
+        color: black;
+      }
+
+      .container {
+        margin: 20px auto;
+        max-width: 600px;
+        background-color: rgb(209, 207, 207);
+        border-radius: 15px;
+        padding: 40px;
+      }
+
+      h1 {
+        text-align: center;
+      }
+
+      p {
+        text-align: center;
+      }
+
+      h2 {
+        text-align: center;
+      }
+
+      img {
+        width: 100%;
+        height: 148px;
+        border-radius: 15px;
+      }
+
+      .img-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+        place-content: center;
+        margin: 55px 15px;
+      }
+
+      .inv-items img {
+        transition: all 200ms ease-in-out;
+        object-fit: cover;
+      }
+
+      .inv-items img:hover {
+        opacity: 0.7;
+        transform: scale(1.2);
+      }
+
+      .inv-items p {
+        text-align: center;
+        padding: 0;
+      }
+
+      ul {
+        list-style: inside;
+      }
+
+      li {
+        padding: 10px;
+        line-height: 20px;
+      }
+
+      .list-container {
+        background: radial-gradient(
+          circle at 0% 0.5%,
+          rgb(241, 241, 242) 0.1%,
+          rgb(224, 226, 228) 100.2%
+        ); 
+        border-radius: 10px;
+        padding: 15px;
+      }
+
+      .learn-more {
+        display: block;
+        margin: 30px auto 0 auto;
+        border: 1px solid white;
+        background: white;
+        border-radius: 5px;
+        font-size: 16px;
+        padding: 10px 15px;
+        cursor: pointer;
+        transition: all 200ms ease-in-out;
+      }
+
+      .learn-more:hover {
+        color: white;
+        background: transparent;
+      }
+
+      footer {
+        text-align: center;
+        margin: 45px auto;
+        padding: 8px;
+        max-width: 25%;
+        border-radius: 6px;
+      }
+
+      footer a {
+        color: rgb(146, 31, 31);
+        transition: all 200ms ease-in-out;
+        text-decoration: none;
+      }
+
+      footer a:hover {
+        color: rgb(197, 133, 133);
+        text-decoration: underline;
+      }
+    </style>
+
+    
+  </head>
+  <body>
+    <button class="dark-mode-button">Dark Mode</button>
+
+    <div class="container">
+      <h1>I love the Resident Evil games</h1>
+      <p>
+        Although I like to play other games, I come back to this game series
+        very often
+      </p>
+      <div class="img-container">
+        <div class="inv-items">
+          <a
+            href="https://www.google.com/search?q=resident+evil+2+remake&sca_esv=908680befa061847&sxsrf=AKL5yDi0Cctxj6DRfqC9b5wFArBPAtsyDg%3A1795210608883&ei=cL0Aa6PBNeimmtkPy7yRoQQ&biw=824&bih=874&uact=5&oq=resident+evil+2+remake&gs_lp=Egxnd3Mtd2l6LXNlcnAiFnJlc2lkZW50IGV2aWwgMiByZW1ha2UyBBAjGCcyDRAuGIAEGIoFGEMYsQMyDRAAGIAEGBQYhwIYtAcyDRAAGIAEGIoFGEMYtAcyCBAAGIAEGLQHMgoQABiABBgUGIcCMg0QABiABBiKBRhDGLQHMggQABiABBi0BzIIEAAYgAQYtAcyCBAAGIAEGLQHSNQIUIYHWIYHcAJ4AZABAJgBR6ABR6oBATG4AQPIAQD4AQGYAgOgAlzCAgoQABhHGNYEGLADmAMAiAYBkAYIkgcBM6AH5AmyBwExuAdQwgcDMi0zyAcNgAgB&sclient=gws-wiz-serp"
+            target="_blank"
+            ><img
+              src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/913/original/images.jpg?1795207364"
+              alt=""
+          /></a>
+          <p>Resident Evil 2 Remake</p>
+        </div>
+        <div class="inv-items">
+          <a
+            href="https://www.google.com/search?q=resident+evil+3+remake&sca_esv=908680befa061847&biw=824&bih=874&sxsrf=AKL5yDjLc8DXD8WCGpkOvGXjsyLcQ_VY8Q%3A1795210619163&ei=e70Aa8O5CYSzqtsPmcnE8QU&uact=5&oq=resident+evil+3+remake&gs_lp=Egxnd3Mtd2l6LXNlcnAiFnJlc2lkZW50IGV2aWwgMyByZW1ha2UyChAjGPAFGMkCGCcyDhAAGIAEGIoFGJECGLQHMgsQLhiABBiKBRiRAjIIEAAYgAQYtAcyDhAAGIAEGIoFGJECGLQHMggQABiABBi0BzIOEAAYgAQYigUYkQIYtAcyCxAAGIAEGIoFGJECMggQABiABBi0BzIIEAAYgAQYtAdI2Q5QhwpY0QpwAXgBkAEAmAGaAaABsAKqAQMwLjK4AQPIAQD4AQGYAgKgArIBwgIHECMYsAMYJ8ICChAAGEcY1gQYsAPCAg0QABiABBiKBRhDGLADmAMAiAYBkAYMkgcDMS4xoAfzEbIHAzAuMbgHpQHCBwMyLTLIBwuACAE&sclient=gws-wiz-serp"
+            target="_blank"
+            ><img
+              src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/914/original/images-1.jpg?1795207593"
+              alt=""
+          /></a>
+          <p>Resident Evil 3 Remake</p>
+        </div>
+        <div class="inv-items">
+          <a
+            href="https://www.google.com/search?q=resident+evil+4+remake&sca_esv=908680befa061847&biw=824&bih=874&sxsrf=AKL5yDiUofnP1-b_vgRQNp7AQQdQJbZahA%3A1795210655348&ei=n70Aa7fgFIivqtsPw9LpsAo&uact=5&oq=resident+evil+4+remake&gs_lp=Egxnd3Mtd2l6LXNlcnAiFnJlc2lkZW50IGV2aWwgNCByZW1ha2UyChAjGMkCGPAFGCcyDhAAGIAEGIoFGJECGLQHMg4QLhiABBiKBRiRAhixAzIOEAAYgAQYigUYkQIYtAcyDhAAGIAEGIoFGJECGLQHMggQABiABBi0BzILEAAYgAQYigUYkQIyCBAAGIAEGLQHMggQABiABBi0BzIIEAAYgAQYtAdIhRZQ2gxY0BFwAXgBkAEAmAFtoAG-AaoBAzEuMbgBA8gBAPgBAZgCA6AC5QHCAg0QIxjJAhjwBRiwAxgnwgIKEAAYRxjWBBiwA8ICDRAAGIAEGIoFGEMYsAPCAg0QLhiABBgUGIcCGLEDwgIGEAAYBxgemAMAiAYBkAYMkgcDMi4xoAfQEbIHAzEuMbgH2QHCBwMyLTPIBxKACAE&sclient=gws-wiz-serp"
+            target="_blank"
+          >
+            <img
+              src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/915/original/images-2.jpg?1795207642"
+              alt=""
+          /></a>
+          <p>Resident Evil 4 Remake</p>
+        </div>
+        <div class="inv-items">
+          <a
+            href="https://www.google.com/search?q=resident+evil+biohazard&sca_esv=908680befa061847&biw=824&bih=874&sxsrf=AKL5yDiOTAT6iug-UQwu7o7etEFNOjgGIA%3A1795210938592&ei=ur4Aa6HSI-S1qtsPwa6qiAo&gs_ssp=eJzj4tVP1zc0TKoqNkouT6k0YPQSL0otzkxJzStRSC3LzFFIyszPSKxKLEoBAA_oDgs&oq=resident+evil+bio&gs_lp=Egxnd3Mtd2l6LXNlcnAiEXJlc2lkZW50IGV2aWwgYmlvKg4IABiABBiKBRiRAhixAzIOEC4YgAQYigUYkQIYsQMyDRAAGIAEGBQYhwIYtAcyCxAAGIAEGIoFGJECMgsQLhiABBiKBRiRAjILEAAYgAQYigUYkQIyCxAuGIAEGIoFGJECMgoQABiABBgUGIcCMgUQABiABDIFEAAYgAQyBRAAGIAESOAnUIsRWP4TcAJ4AZABAJgBU6AB3wGqAQEzuAEByAEA-AEBmAIFoAKUAsICDRAjGMkCGPAFGLADGCfCAgoQABhHGNYEGLADwgINEAAYgAQYigUYQxiwA8ICCBAAGIAEGLEDwgIFEC4YgASYAwCIBgGQBgySBwE1oAfeKLIHATO4B4ACwgcDMi01yAcYgAgB&sclient=gws-wiz-serp"
+            target="_blank"
+            ><img
+              src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/916/original/images-3.jpg?1795207697"
+              alt=""
+          /></a>
+          <p>Resident Evil 7: Biohazard</p>
+        </div>
+        <div class="inv-items">
+          <a
+            href="https://www.google.com/search?q=resident+evil+village&biw=824&bih=874&sca_esv=908680befa061847&sxsrf=AKL5yDihT1jpR7rd9_ub4bzBxFVmFXaWlg%3A1795210961545&ei=0b4Aa_frIPu6qtsPt4isOQ&gs_ssp=eJzj4tVP1zc0zEpOMsotMU4yYPQSLUotzkxJzStRSC3LzFEoy8zJSUxPBQDpzAzY&oq=resident+evil+vill&gs_lp=Egxnd3Mtd2l6LXNlcnAiEnJlc2lkZW50IGV2aWwgdmlsbCoNCAAYgAQYigUYQxixAzINEC4YgAQYigUYQxixAzIKEAAYgAQYFBiHAjIKEAAYgAQYigUYQzIKEAAYgAQYigUYQzIFEAAYgAQyBRAAGIAEMgoQABiABBiKBRhDMgoQABiABBgUGIcCMgUQABiABDIIEAAYgAQYtAdIxR5Q-QpYnxFwAngBkAEAmAGVAaAB1AKqAQMzLjG4AQHIAQD4AQGYAgagApUDwgIKEAAYRxjWBBiwA8ICDRAAGIAEGIoFGEMYsAPCAg0QLhiABBgUGIcCGLEDwgIFEC4YgATCAggQABiABBixA8ICChAuGIAEGBQYhwKYAwCIBgGQBgySBwM1LjGgB8UnsgcDMy4xuAeAA8IHAzItNsgHHYAIAQ&sclient=gws-wiz-serp"
+            target="_blank"
+            ><img
+              src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/917/original/images-4.jpg?1795207763"
+              alt=""
+          /></a>
+          <p>Resident Evil Village</p>
+        </div>
+        <div class="inv-items">
+          <a
+            href="https://www.google.com/search?q=resident+evil+requiem&biw=824&bih=874&sca_esv=908680befa061847&sxsrf=AKL5yDgwlEH91h4tGiRIW-SbR451HwNCKg%3A1795211082356&ei=Sr8Aa6KoFdSsmtkP7oCkMQ&gs_ssp=eJzj4tVP1zc0rEgzqahMM640YPQSLUotzkxJzStRSC3LzFEoSi0szUzNBQDw6w0q&oq=resident+evil+req&gs_lp=Egxnd3Mtd2l6LXNlcnAiEXJlc2lkZW50IGV2aWwgcmVxKg0IABiABBiKBRhDGLEDMg0QLhiABBiKBRhDGLEDMgoQABiABBgUGIcCMgoQABiABBgUGIcCMggQABiABBixAzIIEAAYgAQYtAcyCBAAGIAEGLQHMggQABiABBi0BzILEAAYgAQYsQMYgwEyCBAAGIAEGLQHMgUQABiABEjkH1CXDFjKD3ACeAGQAQCYAU-gAdIBqgEBM7gBAcgBAPgBAZgCBaACggLCAgoQABhHGNYEGLADwgINEAAYgAQYigUYQxiwA8ICChAuGIAEGIoFGEOYAwCIBgGQBgySBwE1oAfILbIHATO4B_ABwgcDMi01yAcWgAgB&sclient=gws-wiz-serp"
+            target="_blank"
+            ><img
+              src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/918/original/images-5.jpg?1795207819"
+              alt=""
+          /></a>
+          <p>Resident Evil Requiem</p>
+        </div>
+      </div>
+
+      <div class="list-container">
+      <h2>Fun Facts About the Series</h2>
+
+      <ul>
+        <li>
+          Director Shinji Mikami spent the first six months of development
+          working alone on the original game before the team expanded
+        </li>
+        <li>
+          Hideki Kamiya's team scrapped a nearly complete version of Resident
+          Evil 2 and rebuilt it from scratch
+        </li>
+        <li>
+          Outfits and tattoos across the series nod to Queen songs and albums,
+          including Made in Heaven, "Let Me Live," and "Mother Love"
+        </li>
+        <li>
+          The remakes pack in deep cuts, from Resident Evil 4 referencing The
+          Terminator firearms to Resident Evil 2 Remake hiding a photo of
+          Rebecca Chambers in a basketball uniform if you search Wesker's desk
+          50 times
+        </li>
+        <li>
+          To coincide with Resident Evil VII's launch, Numskull created a
+          candle. It was meant to be used during VR play to immerse players
+          deeper into the experience
+        </li>
+      </ul>
+      </div>
+
+      <button class="learn-more">Learn More</button>
+    </div>
+
+    <footer>Coded by <a href="https://github.com/justineny">Justine Yglesias</a> and open-sourced on <a href="https://github.com/justineny/Resident-Evil---basic-website">GitHub</a></footer>
+
+    <script>
+      let button = document.querySelector(".learn-more");
+      let darkModeButton = document.querySelector(".dark-mode-button");
+      let body = document.querySelector("body");
+
+      function learnMoreButton() {
+        window.open(
+          "https://vgkami.com/where-to-start-with-resident-evil-the-best-first-game-for-you/",
+          "_blank",
+        );
+      }
+      button.addEventListener("click", learnMoreButton);
+
+      function changeTheme() {
+        body.classList.toggle("dark");
+
+        if (body.classList.contains("dark")) {
+          darkModeButton.innerHTML = "Light Mode";
+        } else {
+          darkModeButton.innerHTML = "Dark Mode";
+        }
+      }
+      darkModeButton.addEventListener("click", changeTheme);
+    </script>
+  </body>
+</html>
